@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Cards - Box Model</title>
+<style>
+body { font-family: Arial; background-color: #eef2f7; } h1, h2 { text-align: center; }
+
+.card {
+width: 200px;		/* width */ height: 250px;	/* height */
+padding: 15px;		/* space inside the border */ border: 5px solid navy;	/* border	*/ margin: 15px;	 /* space outside the border */ background-color: white;	 /* background	 */
+display: inline-block; vertical-align: top;	text-align: center;
+}
+.price { color: green; font-weight: bold; font-size: 22px; }
+.btn { background-color: navy; color: white; padding: 8px 16px; border: none; }
+
+.content-box { box-sizing: content-box; } /* default: padding is added */
+.border-box { box-sizing: border-box; }	/* padding is included	*/
+
+.sale { background-color: #fff3cd; border-color: orange; }
+.img-box { background-color: lightblue; height: 70px; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<h1>Product Cards</h1>
+
+<h2>box-sizing: content-box (total width = 200 + 30 + 10 = 240px)</h2>
+<div style="text-align:center">
+<div class="card content-box">
+<div class="img-box"></div>
+<h3>Notebook</h3>
+<p class="price">Rs. 60</p>
+<button class="btn">Buy Now</button>
+</div>
+<div class="card content-box sale">
+<div class="img-box"></div>
+<h3>Pen Set</h3>
+<p class="price">Rs. 120</p>
+<button class="btn">Buy Now</button>
+ 
+</div>
+</div>
+
+<h2>box-sizing: border-box (total width = 200px)</h2>
+<div style="text-align:center">
+<div class="card border-box">
+<div class="img-box"></div>
+<h3>Notebook</h3>
+<p class="price">Rs. 60</p>
+<button class="btn">Buy Now</button>
+</div>
+<div class="card border-box sale">
+<div class="img-box"></div>
+<h3>Pen Set</h3>
+<p class="price">Rs. 120</p>
+<button class="btn">Buy Now</button>
+</div>
+</div>
+</body>
+</html>
