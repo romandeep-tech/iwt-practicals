@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Needed for mobile phones -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus News - Responsive</title>
+<style>
+body { font-family: Arial; margin: 0; background-color: #f2f2f2; } header { background-color: darkblue; color: white; text-align: center; padding: 3vh 0; }	/* vh = viewport height */	header h1
+{ font-size: 4vw; margin: 0; } /* vw = viewport width */	nav
+{ background-color: #dde8f5; padding: 1em; text-align: center; } nav a { margin: 0 1em; }
+
+.news { display: flex; flex-wrap: wrap; padding: 2%; }
+.story { width: 30%; margin: 1.5%; background-color: white;	/* 3 columns */ padding: 1em; box-sizing: border-box; }
+.story img { width: 100%; }
+.story h2 { font-size: 1.2rem; }	/* rem = relative to html size */ footer { background-color: darkblue; color: white; text-align: center;
+padding: 1em; }
+
+/* Breakpoint 1: tablets (screen 768px or smaller) */ @media (max-width: 768px)
+{	header h1 { font-size: 6vw; }
+.story { width: 46%; }	/* 2 columns */
+}
+
+/* Breakpoint 2: mobile phones (screen 480px or smaller) */ @media (max-width: 480px)
+{	header h1 { font-size: 8vw; }
+nav a { display: block; margin: 0.5em; }
+.story { width: 100%; margin: 2% 0; } /* 1 column */
+}
+</style>
+</head>
+<body>
+<header><h1>Campus News Daily</h1></header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Sports</a>
+ 
+<a href="#">Technology</a>
+</nav>
+
+<div class="news">
+<div class="story">
+<img src="campus.jpg" alt="Campus">
+<h2>New library opens on campus</h2>
+<p>Students can now study till midnight.</p>
+</div>
+<div class="story">
+<img src="sports.jpg" alt="Sports">
+<h2>College wins inter-university cricket cup</h2>
+<p>The team won the final by 20 runs.</p>
+</div>
+<div class="story">
+<img src="tech.jpg" alt="Technology">
+<h2>Hackathon registrations are open</h2>
+<p>Last date to register is 10 November.</p>
+</div>
+</div>
+
+<footer>&copy; 2026 Campus News</footer>
+</body>
+</html>
