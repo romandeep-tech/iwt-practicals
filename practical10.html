@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ways to use CSS</title>
+
+<!-- 1. External CSS -->
+<link rel="stylesheet" href="style10.css">
+
+<!-- 2. Internal CSS -->
+<style>
+h2 { color: green; }	/* element selector
+*/		.note { background-color: yellow; } /* class selector	*/ #title2 { font-style: italic; }	/* id selector	*/
+
+.colors p { margin: 2px; padding: 4px; }
+.units p { background-color: lightblue; margin: 4px 0; }
+.text p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>CSS Demo Page</h1>
+
+<div class="box">
+<h2>1. Three ways of writing CSS</h2>
+<!-- 3. Inline CSS -->
+<p style="color: red; font-size: 20px;">Inline CSS: written in the tag.</p>
+<p class="note">Internal CSS: written in the style tag.</p>
+<p id="special">External CSS: written in style.css.</p>
+</div>
+
+<div class="box colors">
+<h2 id="title2">2. Colors</h2>
+<p style="color: tomato;">Color name: tomato</p>
+<p style="color: #0000ff;">Hex code: #0000ff</p>
+<p style="color: rgb(0, 128, 0);">RGB: rgb(0, 128, 0)</p>
+<p style="color: hsl(280, 80%, 40%);">HSL: hsl(280, 80%, 40%)</p>
+<p style="background-color: black; color: white;">Background and text color</p>
+</div>
+ 
+<div class="box units">
+<h2>3. Units</h2>
+<p style="width: 200px;">width: 200px</p>
+<p style="width: 50%;">width: 50%</p>
+<p style="font-size: 2em;">font-size: 2em</p>
+<p style="font-size: 1.5rem;">font-size: 1.5rem</p>
+</div>
+
+<div class="box text">
+<h2>4. Typography and text styling</h2>
+<p style="font-family: Georgia; font-size: 18px;">Font family and size</p>
+<p style="font-weight: bold;">Bold text</p>
+<p style="text-decoration: underline;">Underlined text</p>
+<p style="text-transform: uppercase;">uppercase text</p>
+<p style="letter-spacing: 3px; line-height: 2;">Letter and line spacing</p>
+<p style="text-align: right;">Right aligned text</p>
+<p style="text-shadow: 2px 2px 4px gray; font-size: 24px;">Text shadow</p>
+</div>
+</body>
+</html>
