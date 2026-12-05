@@ -1,0 +1,52 @@
+<!-- File: register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration with Validation</title>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+
+<form action="thanks.html" method="get">
+<p>
+Name (letters only, 3 to 20 characters):<br>
+<input type="text" name="name" required minlength="3" maxlength="20" pattern="[A-Za-z ]+" title="Use letters only">
+</p>
+<p>
+Email:<br>
+<input type="email" name="email" required>
+</p>
+<p>
+Mobile number (10 digits):<br>
+<input type="text" name="mobile" required pattern="[0-9]{10}" title="Enter 10 digits">
+</p>
+<p>
+Username (minimum 6 characters):<br>
+<input type="text" name="username" required minlength="6">
+</p>
+<p>
+Age (17 to 30):<br>
+<input type="number" name="age" required min="17" max="30">
+</p>
+<p>
+<input type="checkbox" name="agree" required> I agree to the terms
+</p>
+<input type="submit" value="Register">
+</form>
+</body>
+</html>
+<!-- File: thanks.html -->
+<!DOCTYPE html>
+ 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thank You</title>
+</head>
+<body>
+<h1>Registration Successful!</h1>
+<p>Thank you. Your form passed all the validation rules.</p>
+<p><a href="register.html">Back to form</a></p>
+</body>
+</html>
