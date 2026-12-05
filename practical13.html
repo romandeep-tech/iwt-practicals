@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Menu - Flexbox</title>
+<style>
+body { font-family: Arial; background-color: #fff8e7; margin: 0; } header { background-color: #b33a00; color: white; text-align: center;
+padding: 5px; }
+
+/* Flex container: nav links in a row */
+nav { display: flex; justify-content: center; gap: 20px; background-color: #ffd9b3; padding: 10px; }
+
+/* Flex container for the cards */
+.menu
+{	display: flex;
+flex-direction: row;
+flex-wrap: wrap;	
+/*	/* row or column
+go to next line if full	
+*/	*/	
+justify-
+content: space-around;/* spacing
+stretch;	/* alignment on	on main axis
+cross axis*/	*/	align-items:
+ 
+gap: 15px; padding: 20px;
+}
+.item {
+flex: 1 1 200px;	/* grow, shrink, base size */ max-width: 260px;
+background-color: white; border: 1px solid #ddd; border-radius: 8px;
+overflow: hidden;	text-align: center;
+}
+.item img { width: 100%; }
+.item h3 { margin: 8px 0 4px; }
+.item p { margin: 4px; }
+
+/* Flex inside the card: name on left, price on right */
+.row { display: flex; justify-content: space-between; align-items: center; padding: 10px; }
+.price { color: green; font-weight: bold; }
+button { background-color: #b33a00; color: white; border: none; padding: 6px 12px; }
+</style>
+</head>
+<body>
+<header><h1>Tasty Food Corner</h1></header>
+
+<nav>
+<a href="#">Starters</a>
+<a href="#">Main Course</a>
+<a href="#">Desserts</a>
+</nav>
+
+<div class="menu">
+<div class="item">
+<img src="pizza.jpg" alt="Pizza">
+<p>Cheese loaded with fresh veggies</p>
+<div class="row"><span class="price">Rs. 199</span><button>Order</button></div>
+</div>
+<div class="item">
+<img src="burger.jpg" alt="Burger">
+<p>Crispy patty with sauce</p>
+<div class="row"><span class="price">Rs. 99</span><button>Order</button></div>
+</div>
+<div class="item">
+<img src="pasta.jpg" alt="Pasta">
+<p>Creamy white sauce pasta</p>
+<div class="row"><span class="price">Rs. 149</span><button>Order</button></div>
+</div>
+<div class="item">
+<img src="sandwich.jpg" alt="Sandwich">
+<p>Grilled sandwich with cheese</p>
+<div class="row"><span class="price">Rs. 79</span><button>Order</button></div>
+</div>
+</div>
+</body>
+</html>
+ 
