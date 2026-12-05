@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Profile - Selectors</title>
+<style>
+/* Inheritance: children get font and color from body */
+body { font-family: Arial; color: #333; background-color: #eef2f7; }
+
+/* 1. Element selector */ h1 { color: darkblue; }
+
+/* 2. Class selector */
+.card { background-color: white; border: 1px solid gray; padding: 10px; margin: 10px 0; }
+
+/* 3. ID selector */ #name { color: crimson; }
+
+/* 4. Attribute selectors */
+input[type="text"] { background-color: lightyellow; } a[href^="https"] { color: green; }
+
+/* 5. Combined selectors */
+.card p { margin: 4px 0; }	/* descendant */
+ul > li { color: purple; }	/* child	*/	h2, h3 { border-bottom: 2px solid darkblue; }	/* group */ p.skills { font-weight: bold; }	 /* element + class */
+
+/* Specificity: all three rules target the same paragraph */ p { color: gray; }	/* element = lowest
+*/		.demo { color: blue; }		/* class		= medium	*/ #final { color: red; }	/* id	= highest */
+</style>
+</head>
+<body>
+<h1>Student Profile</h1>
+
+<div class="card">
+<h2 id="name">Romandeep Singh</h2>
+ 
+<p>Branch: CSE | Semester: 1</p>
+<p class="skills">Skills: HTML, CSS</p>
+<p>Hobbies:</p>
+<ul>
+<li>Cricket</li>
+<li>Music</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Contact Form (attribute selector)</h3>
+<input type="text" placeholder="Name">
+<input type="password" placeholder="Password">
+<p><a href="https://www.chitkara.edu.in">Secure link (https)</a></p>
+<p><a href="about.html">Local link</a></p>
+</div>
+
+<div class="card">
+<h3>Specificity and Inheritance</h3>
+<p>Paragraph with only the element rule: gray.</p>
+<p class="demo">Element + class rule: class wins, so blue.</p>
+<p class="demo" id="final">Element + class + id rule: id wins, so red.</p>
+<p>The font of all this text is inherited from body (Arial).</p>
+</div>
+</body>
+</html>
